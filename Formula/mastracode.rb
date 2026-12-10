@@ -1,8 +1,8 @@
 class Mastracode < Formula
   desc "Terminal-based AI coding agent built with Mastra"
   homepage "https://code.mastra.ai/"
-  url "https://registry.npmjs.org/mastracode/-/mastracode-0.12.1.tgz"
-  sha256 "5808e18f160df1282de49822abed15b4a53ef817b3f09f448e62ceaa327b6840"
+  url "https://registry.npmjs.org/mastracode/-/mastracode-0.52.1.tgz"
+  sha256 "6180958d5a9fc9c84711d77181bdb6e5facc253cc8bddad41d7040c8aefe5296"
   license "BUSL-1.1"
 
   livecheck do
